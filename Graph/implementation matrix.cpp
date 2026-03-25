@@ -1,7 +1,19 @@
 #include <bits/stdc++.h>
 using namespace std;
 using ll = long long int;
-
+void printmatrix(int adj[100][100],int n) {
+    cout<<"Adjacency Matrix representation of the graph is: "<<endl;
+    for (int i = 0; i < n; i++)
+    {
+        /* code */
+        for (int j = 0; j < n; j++)
+        {
+            /* code */
+            cout<<adj[i][j]<<" ";
+        }
+        cout<<endl;
+    }
+}
 int main() {
   // adj[n+1][n+1]  // adjacency matrix representation of a graph
   int m,n;
@@ -16,6 +28,5 @@ int main() {
     adj[v][u] = 1; // undirected graph
   }
    // adjacency matrix representation of a graph
-   
     return 0;
 }

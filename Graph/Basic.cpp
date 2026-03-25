@@ -10,6 +10,7 @@ int main() {
     // cyclic graph
     // acyclic graph
     // degree no of njodes connected to it
+    // path does not contain repeated nodes
     //indegree no of edges coming to a node
     //outdegree no of edges going out of a node
     //edge weight is the cost of traversing an edge

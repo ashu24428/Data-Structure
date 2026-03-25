@@ -20,7 +20,7 @@ Here, substr(2, 3) extracts a substring starting at
   //possible rotation of string
   string s = "Hello, World!";
     cout << "Original string: " << s << endl;
-
+/*
     // Extracting a substring
     string sub = s.substr(2, 3); // "llo"
     cout << "Substring from index 2 with length 3: " << sub << endl;
@@ -29,6 +29,15 @@ Here, substr(2, 3) extracts a substring starting at
     cout << "Possible rotations of the string:" << endl;
   for (size_t i = 0; i < s.length(); i++) {
             string rotated = s.substr(i) + s.substr(0, i);  
+        }
+*/
+string z="ashu";
+int n=z.length();
+        // another method to find all substring 
+        for(int i=0;i<n;i++){
+          for(int j=i;j<n;j++){
+            cout<<z.substr(i,j-i+1)<<endl;
+          }
         }
     return 0
     ;
